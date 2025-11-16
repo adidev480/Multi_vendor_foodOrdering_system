@@ -110,7 +110,7 @@ class OrderController extends Controller
             $tt = $totalAmount;
         }
 
-        \Stripe\Stripe::setApiKey('sk_test_51ST20UGmU9wZIWs4hfxEe7gumF8Yz665SCytjWZgVP7Med9NsVGQEHZALZ3xGr6p3deTrPEExOQF7EngiMVCuylJ00NHH9XTXv');
+        \Stripe\Stripe::setApiKey('----');
         
         $token = $_POST['stripeToken'];
 

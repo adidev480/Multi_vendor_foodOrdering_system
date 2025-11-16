@@ -270,7 +270,7 @@
  <!-- /////////////////////////----------Start JavaScript  ------- ///////////////////////////// -->
 <script type="text/javascript">
    // Create a Stripe client.
-   var stripe = Stripe('pk_test_51ST20UGmU9wZIWs430nzxT28gNcn0om08JJNcIDLvPovL3mSJ8x4hcLntXaGSjkFdiaXRukQEacmN32bX7ON489e00jFDlbFch');
+   var stripe = Stripe('---');
    // Create an instance of Elements.
    var elements = stripe.elements();
    // Custom styling can be passed to options when creating an Element.
